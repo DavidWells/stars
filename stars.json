@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-11-01T01:17:21.170Z",
-  "total": 6946,
+  "generatedAt": "2026-11-08T01:32:43.813Z",
+  "total": 6947,
   "stars": [
+    {
+      "repo": "joelhooks/alchemy-turbo-cache",
+      "url": "https://github.com/joelhooks/alchemy-turbo-cache",
+      "homepage": null,
+      "starredAt": "2026-11-06T05:50:53Z",
+      "createdAt": "2026-11-05T04:24:41Z",
+      "updatedAt": "2026-11-06T23:01:41Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "branch": "main",
+      "stars": 25,
+      "isPublic": true,
+      "isTemplate": false,
+      "isArchived": false,
+      "isFork": false,
+      "description": "⚡ Turborepo remote cache on Cloudflare Workers + R2, declared as an Alchemy cartridge",
+      "tags": []
+    },
     {
       "repo": "wevm/incur",
       "url": "https://github.com/wevm/incur",
