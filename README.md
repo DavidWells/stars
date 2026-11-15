@@ -21,13 +21,16 @@ I fancy myself a GitHub spelunker. Through my journeys I find a lot of cool pack
 
 Below is an index to quickly CTRL+F to find them.
 
-Total Stars: <!-- doc-gen STAR_COUNT -->6,862<!-- end-doc-gen -->
+Total Stars: <!-- doc-gen STAR_COUNT -->6,864<!-- end-doc-gen -->
 
 Full list here: https://davidwells.github.io/stars
 
 <!-- doc-gen ALL_STARS_TABLE -->
 | Repo | Description | Language | Stars | Starred On |
 | --- | --- | --- | ---: | --- |
+| [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) | Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers. Tags: #cloudflare #cloudflare-workers #durable-objects #nodejs #rivet #self-hosted #serverless #sqlite #typescript #wrangler | TypeScript | 558 | [Nov 14, 2026](./stars/rivet-dev/open-orange.md) |
+| [aws-samples/iam-identity-center-team](https://github.com/aws-samples/iam-identity-center-team) | Open-source temporary elevated access solution for AWS IAM Identity Center. | JavaScript | 612 | [Nov 11, 2026](./stars/aws-samples/iam-identity-center-team.md) |
+| [c15t/c15t](https://github.com/c15t/c15t) | Open-source cookie consent manager and GDPR cookie banner for React, Next.js, Vue and JavaScript. Google Consent Mode v... Tags: #astro #ccpa #cmp #consent-management #consent-mode #cookie-banner #cookie-consent #gdpr #gdpr-consent #iab-tcf #javascript #nextjs #nuxt #open-source #privacy #react #self-hosted #svelte #typescript #vue | TypeScript | 2,036 | [Nov 09, 2026](./stars/c15t/c15t.md) |
 | [joelhooks/alchemy-turbo-cache](https://github.com/joelhooks/alchemy-turbo-cache) | ⚡ Turborepo remote cache on Cloudflare Workers + R2, declared as an Alchemy cartridge | TypeScript | 25 | [Nov 06, 2026](./stars/joelhooks/alchemy-turbo-cache.md) |
 | [wevm/incur](https://github.com/wevm/incur) | CLI framework for agents and humans | TypeScript | 640 | [Oct 20, 2026](./stars/wevm/incur.md) |
 | [remorses/mdastic](https://github.com/remorses/mdastic) | Markdown and MDX parser in TypeScript. Exact remark mdast output, 17 to 28x faster. Tags: #commonmark #gfm #markdown #mdast #mdx #parser #remark #typescript | TypeScript | 17 | [Oct 14, 2026](./stars/remorses/mdastic.md) |
@@ -1025,9 +1028,6 @@ Full list here: https://davidwells.github.io/stars
 | [sam-goodwin/mini-workflow](https://github.com/sam-goodwin/mini-workflow) |  | TypeScript | 26 | [Oct 02, 2024](./stars/sam-goodwin/mini-workflow.md) |
 | [purple-technology/serverless-monitoring-plugin](https://github.com/purple-technology/serverless-monitoring-plugin) | Plugin for Serverless Framework which generates dashboards for different resources | JavaScript | 2 | [Sep 30, 2024](./stars/purple-technology/serverless-monitoring-plugin.md) |
 | [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | :art: Diagram as Code for prototyping cloud system architectures Tags: #architecture #diagram #diagram-as-code #graphviz | Python | 40,335 | [Sep 29, 2024](./stars/mingrammer/diagrams.md) |
-| [inngest/workflow-kit](https://github.com/inngest/workflow-kit) | The quickest and easiest way to add a Zapier-like workflow UI experience to your product. Define actions in your backen... Tags: #durable-functions #durable-workflows #react #typescript #workflow-engine | TypeScript | 133 | [Sep 25, 2024](./stars/inngest/workflow-kit.md) |
-| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials Tags: #credentials #devsecops #dynamic-analysis #hacktoberfest #precommit #scanning #secret #secret-management #secrets #security #security-tools #trufflehog #verification | Go | 18,224 | [Sep 23, 2024](./stars/trufflesecurity/trufflehog.md) |
-| [tux86/lambda-function-url-custom-domain](https://github.com/tux86/lambda-function-url-custom-domain) | Configuring a Custom domain for AWS Lambda Function URL without an API Gateway Tags: #cloudfront #custom-domain #lambda #route53 #serverless #serverless-framework | JavaScript | 7 | [Sep 23, 2024](./stars/tux86/lambda-function-url-custom-domain.md) |
 <!-- end-doc-gen -->
 
 ## About this repo
