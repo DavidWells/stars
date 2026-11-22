@@ -21,13 +21,17 @@ I fancy myself a GitHub spelunker. Through my journeys I find a lot of cool pack
 
 Below is an index to quickly CTRL+F to find them.
 
-Total Stars: <!-- doc-gen STAR_COUNT -->6,864<!-- end-doc-gen -->
+Total Stars: <!-- doc-gen STAR_COUNT -->6,866<!-- end-doc-gen -->
 
 Full list here: https://davidwells.github.io/stars
 
 <!-- doc-gen ALL_STARS_TABLE -->
 | Repo | Description | Language | Stars | Starred On |
 | --- | --- | --- | ---: | --- |
+| [jolehuit/clother](https://github.com/jolehuit/clother) | Use multiple Claude Code–compatible LLM providers from one CLI, switching profiles instantly with simple clother-* comm... Tags: #claude #claudecode #cli #vibecoding | Go | 433 | [Nov 18, 2026](./stars/jolehuit/clother.md) |
+| [shortdiv/parseltongue](https://github.com/shortdiv/parseltongue) |  | TypeScript | 1 | [Nov 17, 2026](./stars/shortdiv/parseltongue.md) |
+| [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E... | Python | 6,801 | [Nov 16, 2026](./stars/danyuchn/asd-ste100-skill.md) |
+| [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) | macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet | Rust | 185 | [Nov 16, 2026](./stars/aarondfrancis/fleet.md) |
 | [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) | Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers. Tags: #cloudflare #cloudflare-workers #durable-objects #nodejs #rivet #self-hosted #serverless #sqlite #typescript #wrangler | TypeScript | 558 | [Nov 14, 2026](./stars/rivet-dev/open-orange.md) |
 | [aws-samples/iam-identity-center-team](https://github.com/aws-samples/iam-identity-center-team) | Open-source temporary elevated access solution for AWS IAM Identity Center. | JavaScript | 612 | [Nov 11, 2026](./stars/aws-samples/iam-identity-center-team.md) |
 | [c15t/c15t](https://github.com/c15t/c15t) | Open-source cookie consent manager and GDPR cookie banner for React, Next.js, Vue and JavaScript. Google Consent Mode v... Tags: #astro #ccpa #cmp #consent-management #consent-mode #cookie-banner #cookie-consent #gdpr #gdpr-consent #iab-tcf #javascript #nextjs #nuxt #open-source #privacy #react #self-hosted #svelte #typescript #vue | TypeScript | 2,036 | [Nov 09, 2026](./stars/c15t/c15t.md) |
@@ -1024,10 +1028,6 @@ Full list here: https://davidwells.github.io/stars
 | [Automattic/harper-obsidian-plugin](https://github.com/Automattic/harper-obsidian-plugin) |  | Just | 37 | [Oct 06, 2024](./stars/Automattic/harper-obsidian-plugin.md) |
 | [t3dotgg/quickpic](https://github.com/t3dotgg/quickpic) | Turn SVGs into high resolution PNGs in 2 clicks | TypeScript | 1,122 | [Oct 06, 2024](./stars/t3dotgg/quickpic.md) |
 | [bensenescu/sst-feature-flag](https://github.com/bensenescu/sst-feature-flag) | SST Feature Flag is a feature flagging service that you can deploy into your AWS account with only a few simple command... | TypeScript | 62 | [Oct 04, 2024](./stars/bensenescu/sst-feature-flag.md) |
-| [pwrdrvr/lambda-dispatch](https://github.com/pwrdrvr/lambda-dispatch) | Lambda Dispatch for AWS Lambda - Avoid cold starts, save up to 80%! Tags: #aws #aws-lambda #cold-start #csharp #dotnet #http2 #rust-lang | C# | 44 | [Oct 03, 2024](./stars/pwrdrvr/lambda-dispatch.md) |
-| [sam-goodwin/mini-workflow](https://github.com/sam-goodwin/mini-workflow) |  | TypeScript | 26 | [Oct 02, 2024](./stars/sam-goodwin/mini-workflow.md) |
-| [purple-technology/serverless-monitoring-plugin](https://github.com/purple-technology/serverless-monitoring-plugin) | Plugin for Serverless Framework which generates dashboards for different resources | JavaScript | 2 | [Sep 30, 2024](./stars/purple-technology/serverless-monitoring-plugin.md) |
-| [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | :art: Diagram as Code for prototyping cloud system architectures Tags: #architecture #diagram #diagram-as-code #graphviz | Python | 40,335 | [Sep 29, 2024](./stars/mingrammer/diagrams.md) |
 <!-- end-doc-gen -->
 
 ## About this repo
