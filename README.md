@@ -21,13 +21,14 @@ I fancy myself a GitHub spelunker. Through my journeys I find a lot of cool pack
 
 Below is an index to quickly CTRL+F to find them.
 
-Total Stars: <!-- doc-gen STAR_COUNT -->6,862<!-- end-doc-gen -->
+Total Stars: <!-- doc-gen STAR_COUNT -->6,863<!-- end-doc-gen -->
 
 Full list here: https://davidwells.github.io/stars
 
 <!-- doc-gen ALL_STARS_TABLE -->
 | Repo | Description | Language | Stars | Starred On |
 | --- | --- | --- | ---: | --- |
+| [mattzcarey/everystate](https://github.com/mattzcarey/everystate) | lightning fast, formal verification engine | Rust | 1,209 | [Nov 29, 2026](./stars/mattzcarey/everystate.md) |
 | [jolehuit/clother](https://github.com/jolehuit/clother) | Use multiple Claude Code–compatible LLM providers from one CLI, switching profiles instantly with simple clother-* comm... Tags: #claude #claudecode #cli #vibecoding | Go | 433 | [Nov 18, 2026](./stars/jolehuit/clother.md) |
 | [shortdiv/parseltongue](https://github.com/shortdiv/parseltongue) |  | TypeScript | 1 | [Nov 17, 2026](./stars/shortdiv/parseltongue.md) |
 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) | ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E... | Python | 6,801 | [Nov 16, 2026](./stars/danyuchn/asd-ste100-skill.md) |
@@ -1027,7 +1028,6 @@ Full list here: https://davidwells.github.io/stars
 | [andrico1234/the-dilemmas-youll-face](https://github.com/andrico1234/the-dilemmas-youll-face) | The Dilemmas You'll Face When Creating Your First Component Library |  | 150 | [Oct 09, 2024](./stars/andrico1234/the-dilemmas-youll-face.md) |
 | [Automattic/harper-obsidian-plugin](https://github.com/Automattic/harper-obsidian-plugin) |  | Just | 37 | [Oct 06, 2024](./stars/Automattic/harper-obsidian-plugin.md) |
 | [t3dotgg/quickpic](https://github.com/t3dotgg/quickpic) | Turn SVGs into high resolution PNGs in 2 clicks | TypeScript | 1,122 | [Oct 06, 2024](./stars/t3dotgg/quickpic.md) |
-| [bensenescu/sst-feature-flag](https://github.com/bensenescu/sst-feature-flag) | SST Feature Flag is a feature flagging service that you can deploy into your AWS account with only a few simple command... | TypeScript | 62 | [Oct 04, 2024](./stars/bensenescu/sst-feature-flag.md) |
 <!-- end-doc-gen -->
 
 ## About this repo
