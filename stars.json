@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-11-29T03:05:58.678Z",
-  "total": 6954,
+  "generatedAt": "2026-12-06T03:20:07.600Z",
+  "total": 6955,
   "stars": [
+    {
+      "repo": "mattzcarey/everystate",
+      "url": "https://github.com/mattzcarey/everystate",
+      "homepage": "",
+      "starredAt": "2026-11-29T18:25:40Z",
+      "createdAt": "2026-11-12T22:07:42Z",
+      "updatedAt": "2026-12-05T17:17:00Z",
+      "language": "Rust",
+      "license": "MIT",
+      "branch": "main",
+      "stars": 1209,
+      "isPublic": true,
+      "isTemplate": false,
+      "isArchived": false,
+      "isFork": false,
+      "description": "lightning fast, formal verification engine",
+      "tags": []
+    },
     {
       "repo": "jolehuit/clother",
       "url": "https://github.com/jolehuit/clother",
