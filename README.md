@@ -21,7 +21,7 @@ I fancy myself a GitHub spelunker. Through my journeys I find a lot of cool pack
 
 Below is an index to quickly CTRL+F to find them.
 
-Total Stars: <!-- doc-gen STAR_COUNT -->6,853<!-- end-doc-gen -->
+Total Stars: <!-- doc-gen STAR_COUNT -->6,851<!-- end-doc-gen -->
 
 Full list here: https://davidwells.github.io/stars
 
@@ -74,6 +74,7 @@ Full list here: https://davidwells.github.io/stars
 | [MobileReality/mdma](https://github.com/MobileReality/mdma) | Interactive documents from Markdown. Extends MD with forms, approvals, webhooks, and more — built for next gen apps Tags: #agent-skills #ai-agents #claude-skill #generative-ui #interactive-markdown #llm #mcp #mcp-server #mdma #model-context-protocol #react #remark-plugin #typescript | TypeScript | 55 | [Jul 23, 2026](./stars/MobileReality/mdma.md) |
 | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform, customizable ML solutions for live and streaming media. Tags: #android #audio-processing #c-plus-plus #calculator #computer-vision #deep-learning #framework #graph-based #graph-framework #inference #machine-learning #mediapipe #mobile-development #perception #pipeline-framework #stream-processing #video-processing | C++ | 36,271 | [Jul 23, 2026](./stars/google-ai-edge/mediapipe.md) |
 | [Rich-Harris/magic-string](https://github.com/Rich-Harris/magic-string) | Manipulate strings like a wizard | TypeScript | 2,754 | [Jul 23, 2026](./stars/Rich-Harris/magic-string.md) |
+| [made-in-common/magic-string](https://github.com/made-in-common/magic-string) | Manipulate strings like a wizard | TypeScript | 2,791 | [Jul 23, 2026](./stars/made-in-common/magic-string.md) |
 | [unjs/unplugin](https://github.com/unjs/unplugin) | Unified plugin system for Vite, Rollup, Webpack, esbuild, Rolldown, and more Tags: #esbuild #rolldown #rollup #rspack #unplugin #vite #webpack | TypeScript | 3,604 | [Jul 23, 2026](./stars/unjs/unplugin.md) |
 | [gajus/zod-compiler](https://github.com/gajus/zod-compiler) | Compile Zod schemas into zero-overhead validation functions at build time. Works with Vite, webpack, esbuild, Rollup, e... Tags: #zod | TypeScript | 541 | [Jul 23, 2026](./stars/gajus/zod-compiler.md) |
 | [yuzutech/kroki](https://github.com/yuzutech/kroki) | Creates diagrams from textual descriptions! Tags: #api #blockdiag #bpmn #bytefield #c4 #diagrams #ditaa #erd #excalidraw #graphviz #hacktoberfest #images #mermaid #pikchr #plantuml #svgbob #text #uml #umlet #wavedrom | JavaScript | 4,258 | [Jul 22, 2026](./stars/yuzutech/kroki.md) |
@@ -1027,7 +1028,6 @@ Full list here: https://davidwells.github.io/stars
 | [unadlib/mutative](https://github.com/unadlib/mutative) | Efficient immutable updates, 2-6x faster than naive handcrafted reducer, and more than 10x faster than Immer. Tags: #immer #immutability #immutable #mutable #mutation #mutative #react #reducer #redux #state-management | TypeScript | 1,680 | [Oct 09, 2024](./stars/unadlib/mutative.md) |
 | [andrico1234/the-dilemmas-youll-face](https://github.com/andrico1234/the-dilemmas-youll-face) | The Dilemmas You'll Face When Creating Your First Component Library |  | 150 | [Oct 09, 2024](./stars/andrico1234/the-dilemmas-youll-face.md) |
 | [Automattic/harper-obsidian-plugin](https://github.com/Automattic/harper-obsidian-plugin) |  | Just | 37 | [Oct 06, 2024](./stars/Automattic/harper-obsidian-plugin.md) |
-| [t3dotgg/quickpic](https://github.com/t3dotgg/quickpic) | Turn SVGs into high resolution PNGs in 2 clicks | TypeScript | 1,122 | [Oct 06, 2024](./stars/t3dotgg/quickpic.md) |
 <!-- end-doc-gen -->
 
 ## About this repo
