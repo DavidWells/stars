@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T09:42:15.079Z",
-  "total": 6955,
+  "generatedAt": "2026-12-20T01:11:31.784Z",
+  "total": 6956,
   "stars": [
     {
       "repo": "mattzcarey/everystate",
@@ -1096,6 +1096,24 @@
       "license": "MIT",
       "branch": "master",
       "stars": 2754,
+      "isPublic": true,
+      "isTemplate": false,
+      "isArchived": false,
+      "isFork": false,
+      "description": "Manipulate strings like a wizard",
+      "tags": []
+    },
+    {
+      "repo": "made-in-common/magic-string",
+      "url": "https://github.com/made-in-common/magic-string",
+      "homepage": null,
+      "starredAt": "2026-07-23T01:35:51Z",
+      "createdAt": "2014-11-03T23:10:14Z",
+      "updatedAt": "2026-12-17T01:38:49Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "branch": "main",
+      "stars": 2791,
       "isPublic": true,
       "isTemplate": false,
       "isArchived": false,
